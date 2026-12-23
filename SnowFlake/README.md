@@ -29,7 +29,7 @@ snowflake生成的ID整体上按照时间自增排序，并且整个分布式系
 /**
  * 描述: Twitter的分布式自增ID雪花算法snowflake (Java版)
  *
- * @author hekuangsheng
+ * @author singgel
  * @create 2018-03-13 12:37
  **/
 public class SnowFlake {
